@@ -1,0 +1,20 @@
+/* Додаткові стилі поверх Bootstrap */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Відступи для кнопок фільтрації */
+#controls button {
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
